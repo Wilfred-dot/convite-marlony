@@ -99,7 +99,6 @@
     return a;
   }
   C.contactosDirecao.forEach(function (c, i) { var a = contacto(c); a.classList.add('reveal'); a.style.setProperty('--d', (i * .1) + 's'); $('contDirecao').appendChild(a); });
-  C.contactosDuvidas.forEach(function (c, i) { var a = contacto(c); a.classList.add('reveal'); a.style.setProperty('--d', (i * .1) + 's'); $('contDuvidas').appendChild(a); });
 
 
   /* ---------- programa ---------- */
@@ -248,12 +247,6 @@
   window.addEventListener('resize', ajustarRota);
   ajustarRota();
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(ajustarRota);
-
-  /* ---------- frase a escrever (toque de Administração Pública) ---------- */
-  if (C.toquesAP && !reduce) {
-    var frase = C.fraseCapa || '', i = 0, cl = $('fraseCapa');
-    (function type() { cl.textContent = frase.slice(0, i++); if (i <= frase.length) setTimeout(type, 70); })();
-  } else if (C.toquesAP) { $('fraseCapa').textContent = C.fraseCapa || ''; }
 
   /* ---------- fundo animado ---------- */
   var cv = $('bg'), cx = cv.getContext('2d'), pts = [], W, H, dpr = Math.min(window.devicePixelRatio || 1, 2);

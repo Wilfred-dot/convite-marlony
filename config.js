@@ -42,13 +42,10 @@ window.CONFIG = {
 
   /* ---- CONTACTOS (só números, sem +258) ---- */
   whatsappRsvp: "258848207828",            // recebe as confirmações
-  contactosDirecao: [                      // para chegar ao local (lado a lado)
+  contactosDirecao: [                      // direcção e dúvidas (mesmos números)
     { nome: "Marlony", etiqueta: "Tmcel",    numero: "834058355" },
-    { nome: "Marlony", etiqueta: "Vodacom",  numero: "848207828" }
-  ],
-  contactosDuvidas: [                      // para dúvidas
-    { nome: "Marlony", etiqueta: "Tmcel",    numero: "834058355" },
-    { nome: "Marlony", etiqueta: "Vodacom",  numero: "848207828" }
+    { nome: "Marlony", etiqueta: "Vodacom",  numero: "848207828" },
+    { nome: "Marlony", etiqueta: "Movitel",  numero: "878907828" }
   ],
 
   /* ---- PRESENTE ---- */
@@ -56,6 +53,7 @@ window.CONFIG = {
     titular: "Marlony Mário Farelo Ferrão",
     contas: [
       { rotulo: "M-Pesa", numero: "848207828" },   // Vodacom (84)
+      { rotulo: "e-Mola", numero: "878907828" },   // Movitel (87)
       { rotulo: "mKesh",  numero: "834058355" }    // Tmcel (83)
     ]
   },
@@ -66,14 +64,13 @@ window.CONFIG = {
        {Confirma}  -> "Confirmem"    (com &)  |  "Confirme"
        {tua}       -> "vossa"        (com &)  |  "sua"
        {voce}      -> "vocês"        (com &)  |  "você"                    */
-  fraseCapa: "Servir com ética e compromisso.",
   abertura: "Após anos de dedicação, esforço e perseverança, concluí a minha licenciatura. Com gratidão a Deus e à minha família, tenho a honra de {convidar} para partilhar comigo a alegria desta conquista.",
   agradecimento: "Agradeço a Deus, à minha família, aos docentes e aos amigos que caminharam comigo até aqui.",
   presenteTexto: "Os presentes são bem-vindos e serão recebidos com muito carinho.",
   presenteFisicoTitulo: "Presente físico",
   presenteFisicoTexto: "Entregue em mão no dia da festa.",
   presenteDigitalTitulo: "Transferência móvel",
-  presenteDigitalTexto: "Envie pelo M-Pesa ou pelo mKesh.",
+  presenteDigitalTexto: "Envie pelo M-Pesa, e-Mola ou mKesh.",
   presenteDigitalBotao: "Ver números",
   rsvpTexto: "{Confirma} a {tua} presença até",
   fraseFinal: "A {tua} presença tornará este dia ainda mais especial.",
@@ -96,12 +93,12 @@ window.CONFIG = {
   /* ---- IMAGENS E MÚSICA ---- */
   fotoFormal: "assets/foto-formal.webp",
   logo: "assets/logo-unizambeze.webp",
-  galeria: ["assets/momento-1.webp", "assets/momento-2.webp"],
+  galeria: ["assets/momento-1.webp", "assets/momento-2.webp", "assets/momento-3.webp"],
   musica: "assets/musica.mp3",
   volumeMusica: 0.5,
 
   /* ---- ESTILO ----
-     true  = toques de Administração Pública (balança, colunas, §, Nº, frase a escrever)
+     true  = toques de Administração Pública (balança, colunas, §, Nº)
      false = só o clássico de graduação                                  */
   toquesAP: true
 };
